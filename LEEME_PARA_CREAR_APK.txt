@@ -1,0 +1,27 @@
+# Musicolet — beta Android
+
+Este paquete contiene el proyecto Android preparado para generar un APK de prueba.
+
+## Cómo obtener el APK sin instalar programas en el teléfono
+
+1. En una computadora, entra a https://github.com y crea una cuenta o inicia sesión.
+2. Crea un repositorio nuevo llamado `Musicolet`.
+3. Descomprime este ZIP en la computadora.
+4. Sube **todo el contenido de esta carpeta** al repositorio, manteniendo la carpeta `.github` (incluida la subcarpeta `workflows`).
+   - Importante: `app`, `build.gradle`, `settings.gradle` y `.github` deben quedar directamente en la raíz del repositorio.
+5. Abre la pestaña **Actions** del repositorio.
+6. Selecciona **Build Musicolet APK** y pulsa **Run workflow** (o espera a que termine la primera ejecución).
+7. Cuando termine correctamente, abre la ejecución y descarga el artefacto **Musicolet-debug-apk**.
+8. Dentro del ZIP descargado estará `app-debug.apk`. Pásalo al Android y ábrelo para instalarlo. Android puede pedir permiso para instalar desde esa fuente.
+
+## Qué incluye / límites de esta beta
+
+- Aplicación Android con WebView y selector de archivos de audio.
+- `minSdk 23` (Android 6.0 o superior).
+- La app necesita Internet para las funciones web/embeds.
+- La música local depende de los permisos/URI que entregue Android.
+- YouTube y Spotify se muestran mediante sus reproductores oficiales; no se extrae ni descarga audio de esos servicios.
+
+## Importante
+
+Este ZIP **no es el APK**. Es el proyecto y el flujo automático que puede compilarlo en GitHub Actions. En el entorno donde se preparó no están instalados Android SDK ni Gradle, y no hay conexión de red para descargarlos; por eso no fue posible compilar ni probar un APK aquí.
